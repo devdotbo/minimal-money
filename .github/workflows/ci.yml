@@ -97,7 +97,7 @@ jobs:
         fail_ci_if_error: false
     
     - name: Upload coverage HTML
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v6
       with:
         name: coverage-report
         path: coverage.html
@@ -140,7 +140,7 @@ jobs:
         go build -o "${output_name}" -ldflags="-s -w" cmd/budget/main.go
     
     - name: Upload binary
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v6
       with:
         name: minimal-money-${{ matrix.goos }}-${{ matrix.goarch }}
         path: minimal-money-*
